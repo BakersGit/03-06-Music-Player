@@ -1,0 +1,221 @@
+{
+    "feed": {
+        "title": "Classement des morceaux",
+        "id": "https://rss.applemarketingtools.com/api/v2/fr/music/most-played/10/songs.json",
+        "author": {
+            "name": "Apple",
+            "url": "https://www.apple.com/"
+        },
+        "links": [
+            {
+                "self": "https://rss.applemarketingtools.com/api/v2/fr/music/most-played/10/songs.json"
+            }
+        ],
+        "copyright": "Copyright © 2024 Apple Inc. All rights reserved.",
+        "country": "fr",
+        "icon": "https://www.apple.com/favicon.ico",
+        "updated": "Tue, 1 Oct 2024 12:45:33 +0000",
+        "results": [
+            {
+                "artistName": "SDM",
+                "id": "1757803290",
+                "name": "POUR ELLE",
+                "releaseDate": "2024-09-27",
+                "kind": "songs",
+                "artistId": "455690468",
+                "artistUrl": "https://music.apple.com/fr/artist/sdm/455690468",
+                "contentAdvisoryRating": "Explict",
+                "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/46/95/64469515-0230-b26c-69cf-5db61f5ea879/24UMGIM72197.rgb.jpg/100x100bb.jpg",
+                "genres": [
+                    {
+                        "name": "Hip-hop/Rap"
+                    },
+                    {
+                        "name": "Musique"
+                    }
+                ],
+                "url": "https://music.apple.com/fr/album/pour-elle/1757802855?i=1757803290"
+            },
+            {
+                "artistName": "SDM & Werenoi",
+                "id": "1757803284",
+                "name": "METALLICA",
+                "releaseDate": "2024-09-27",
+                "kind": "songs",
+                "artistId": "455690468",
+                "artistUrl": "https://music.apple.com/fr/artist/sdm/455690468",
+                "contentAdvisoryRating": "Explict",
+                "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/46/95/64469515-0230-b26c-69cf-5db61f5ea879/24UMGIM72197.rgb.jpg/100x100bb.jpg",
+                "genres": [
+                    {
+                        "name": "Hip-hop/Rap"
+                    },
+                    {
+                        "name": "Musique"
+                    }
+                ],
+                "url": "https://music.apple.com/fr/album/metallica/1757802855?i=1757803284"
+            },
+            {
+                "artistName": "SDM & Hamza",
+                "id": "1757803472",
+                "name": "TOKA",
+                "releaseDate": "2024-09-27",
+                "kind": "songs",
+                "artistId": "455690468",
+                "artistUrl": "https://music.apple.com/fr/artist/sdm/455690468",
+                "contentAdvisoryRating": "Explict",
+                "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/46/95/64469515-0230-b26c-69cf-5db61f5ea879/24UMGIM72197.rgb.jpg/100x100bb.jpg",
+                "genres": [
+                    {
+                        "name": "Hip-hop/Rap"
+                    },
+                    {
+                        "name": "Musique"
+                    }
+                ],
+                "url": "https://music.apple.com/fr/album/toka/1757802855?i=1757803472"
+            },
+            {
+                "artistName": "SDM",
+                "id": "1757803302",
+                "name": "CARTIER SANTOS",
+                "releaseDate": "2024-09-27",
+                "kind": "songs",
+                "artistId": "455690468",
+                "artistUrl": "https://music.apple.com/fr/artist/sdm/455690468",
+                "contentAdvisoryRating": "Explict",
+                "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/46/95/64469515-0230-b26c-69cf-5db61f5ea879/24UMGIM72197.rgb.jpg/100x100bb.jpg",
+                "genres": [
+                    {
+                        "name": "Hip-hop/Rap"
+                    },
+                    {
+                        "name": "Musique"
+                    }
+                ],
+                "url": "https://music.apple.com/fr/album/cartier-santos/1757802855?i=1757803302"
+            },
+            {
+                "artistName": "SDM",
+                "id": "1757803294",
+                "name": "JEUX D'ECHECS",
+                "releaseDate": "2024-09-27",
+                "kind": "songs",
+                "artistId": "455690468",
+                "artistUrl": "https://music.apple.com/fr/artist/sdm/455690468",
+                "contentAdvisoryRating": "Explict",
+                "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/46/95/64469515-0230-b26c-69cf-5db61f5ea879/24UMGIM72197.rgb.jpg/100x100bb.jpg",
+                "genres": [
+                    {
+                        "name": "Hip-hop/Rap"
+                    },
+                    {
+                        "name": "Musique"
+                    }
+                ],
+                "url": "https://music.apple.com/fr/album/jeux-dechecs/1757802855?i=1757803294"
+            },
+            {
+                "artistName": "SDM",
+                "id": "1757803307",
+                "name": "ALVALM",
+                "releaseDate": "2024-09-27",
+                "kind": "songs",
+                "artistId": "455690468",
+                "artistUrl": "https://music.apple.com/fr/artist/sdm/455690468",
+                "contentAdvisoryRating": "Explict",
+                "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/46/95/64469515-0230-b26c-69cf-5db61f5ea879/24UMGIM72197.rgb.jpg/100x100bb.jpg",
+                "genres": [
+                    {
+                        "name": "Hip-hop/Rap"
+                    },
+                    {
+                        "name": "Musique"
+                    }
+                ],
+                "url": "https://music.apple.com/fr/album/alvalm/1757802855?i=1757803307"
+            },
+            {
+                "artistName": "SDM",
+                "id": "1757803280",
+                "name": "PLUS RIEN",
+                "releaseDate": "2024-09-27",
+                "kind": "songs",
+                "artistId": "455690468",
+                "artistUrl": "https://music.apple.com/fr/artist/sdm/455690468",
+                "contentAdvisoryRating": "Explict",
+                "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/46/95/64469515-0230-b26c-69cf-5db61f5ea879/24UMGIM72197.rgb.jpg/100x100bb.jpg",
+                "genres": [
+                    {
+                        "name": "Hip-hop/Rap"
+                    },
+                    {
+                        "name": "Musique"
+                    }
+                ],
+                "url": "https://music.apple.com/fr/album/plus-rien/1757802855?i=1757803280"
+            },
+            {
+                "artistName": "SDM",
+                "id": "1757803481",
+                "name": "MERCI",
+                "releaseDate": "2024-07-17",
+                "kind": "songs",
+                "artistId": "455690468",
+                "artistUrl": "https://music.apple.com/fr/artist/sdm/455690468",
+                "contentAdvisoryRating": "Explict",
+                "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/46/95/64469515-0230-b26c-69cf-5db61f5ea879/24UMGIM72197.rgb.jpg/100x100bb.jpg",
+                "genres": [
+                    {
+                        "name": "Hip-hop/Rap"
+                    },
+                    {
+                        "name": "Musique"
+                    }
+                ],
+                "url": "https://music.apple.com/fr/album/merci/1757802855?i=1757803481"
+            },
+            {
+                "artistName": "SDM",
+                "id": "1757803058",
+                "name": "DRAGO MALEFOY",
+                "releaseDate": "2024-09-27",
+                "kind": "songs",
+                "artistId": "455690468",
+                "artistUrl": "https://music.apple.com/fr/artist/sdm/455690468",
+                "contentAdvisoryRating": "Explict",
+                "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/46/95/64469515-0230-b26c-69cf-5db61f5ea879/24UMGIM72197.rgb.jpg/100x100bb.jpg",
+                "genres": [
+                    {
+                        "name": "Hip-hop/Rap"
+                    },
+                    {
+                        "name": "Musique"
+                    }
+                ],
+                "url": "https://music.apple.com/fr/album/drago-malefoy/1757802855?i=1757803058"
+            },
+            {
+                "artistName": "SDM & Josman",
+                "id": "1757803553",
+                "name": "AFFRANCHIS",
+                "releaseDate": "2024-09-27",
+                "kind": "songs",
+                "artistId": "455690468",
+                "artistUrl": "https://music.apple.com/fr/artist/sdm/455690468",
+                "contentAdvisoryRating": "Explict",
+                "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/46/95/64469515-0230-b26c-69cf-5db61f5ea879/24UMGIM72197.rgb.jpg/100x100bb.jpg",
+                "genres": [
+                    {
+                        "name": "Hip-hop/Rap"
+                    },
+                    {
+                        "name": "Musique"
+                    }
+                ],
+                "url": "https://music.apple.com/fr/album/affranchis/1757802855?i=1757803553"
+            }
+        ]
+    }
+}

@@ -1,10 +1,3 @@
-//
-//  SongDetailView.swift
-//  Music Player
-//
-//  Created by Kai Becker on 30.09.24.
-//
-
 import SwiftUI
 
 struct SongDetailView: View {

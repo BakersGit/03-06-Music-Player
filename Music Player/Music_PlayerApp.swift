@@ -5,7 +5,7 @@ struct Music_PlayerApp: App {
     var body: some Scene {
         WindowGroup {
             NavigationStack{
-                TopSongsView()
+                ChartView()
             }
         }
     }
