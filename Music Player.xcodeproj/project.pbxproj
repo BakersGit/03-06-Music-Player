@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		5D4033B32CAD5E4A00F2C64F /* Enums.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D4033B22CAD5E4A00F2C64F /* Enums.swift */; };
 		5D6CB6D12CAC2AEB00A6CE03 /* CountrySelectionPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D6CB6D02CAC2AEB00A6CE03 /* CountrySelectionPicker.swift */; };
 		CE75F2572C8B14D3001AD0A3 /* Music_PlayerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE75F2562C8B14D3001AD0A3 /* Music_PlayerApp.swift */; };
 		CE75F25B2C8B14D4001AD0A3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CE75F25A2C8B14D4001AD0A3 /* Assets.xcassets */; };
@@ -14,6 +15,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		5D4033B22CAD5E4A00F2C64F /* Enums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Enums.swift; sourceTree = "<group>"; };
 		5D6CB6D02CAC2AEB00A6CE03 /* CountrySelectionPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountrySelectionPicker.swift; sourceTree = "<group>"; };
 		CE75F2532C8B14D3001AD0A3 /* Music Player.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Music Player.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		CE75F2562C8B14D3001AD0A3 /* Music_PlayerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Music_PlayerApp.swift; sourceTree = "<group>"; };
@@ -58,6 +60,7 @@
 			isa = PBXGroup;
 			children = (
 				CE75F2562C8B14D3001AD0A3 /* Music_PlayerApp.swift */,
+				5D4033B22CAD5E4A00F2C64F /* Enums.swift */,
 				5D6CB6D02CAC2AEB00A6CE03 /* CountrySelectionPicker.swift */,
 				5D6CB6C52CAC27E200A6CE03 /* Views */,
 				5D6CB6C42CAC27CF00A6CE03 /* Models */,
@@ -153,6 +156,7 @@
 			files = (
 				5D6CB6D12CAC2AEB00A6CE03 /* CountrySelectionPicker.swift in Sources */,
 				CE75F2572C8B14D3001AD0A3 /* Music_PlayerApp.swift in Sources */,
+				5D4033B32CAD5E4A00F2C64F /* Enums.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -293,7 +297,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -326,7 +330,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",

@@ -4,8 +4,19 @@ import SwiftUI
 struct Music_PlayerApp: App {
     var body: some Scene {
         WindowGroup {
-            NavigationStack{
-                ChartView()
+            TabView{
+                NavigationStack{
+                    ChartView()
+                }
+                .tabItem {
+                    Label("Charts", systemImage: "music.house")
+                }
+                NavigationStack {
+                    SearchView()
+                }
+                .tabItem {
+                    Label("Search", systemImage: "magnifyingglass")
+                }
             }
         }
     }

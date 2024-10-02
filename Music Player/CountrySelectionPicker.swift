@@ -1,5 +1,6 @@
 import Foundation
-
+// alt
+/*
 enum countrySelectionPicker: String, CaseIterable, Identifiable {
     
     case de = "Germany"
@@ -10,3 +11,4 @@ enum countrySelectionPicker: String, CaseIterable, Identifiable {
     
     var id: String { rawValue }
 }
+*/

@@ -1,7 +1,7 @@
 import Foundation
 
 struct ChartResult: Codable {
-    let feed: Feed
+    let feed: Feed?
 }
 
 struct Feed: Codable {
