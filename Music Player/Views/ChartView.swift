@@ -75,15 +75,13 @@ struct ChartView: View {
                                 
                                 VStack(alignment: .leading) {
                                     
-                                    Text("Artist: \(song.artistName)")
+                                    Text("\(song.artistName)")
                                         .font(.headline)
                                     
-                                    Text("Song: \(song.name)")
+                                    Text("\(song.name)")
                                         .font(.subheadline)
                                 }
-                                .padding(15)
                             }
-                            .padding(15)
                         }
                         .listStyle(.plain)
                         .scrollContentBackground(.hidden)
@@ -102,7 +100,7 @@ struct ChartView: View {
                 .clipShape(.rect(cornerRadius: 15))
                 .padding(.vertical,20)
             }
-            .navigationTitle("Top Charts")
+            .navigationTitle("Music Player App")
         }
     }
     private func DataAndJsonDecoder() async throws {
