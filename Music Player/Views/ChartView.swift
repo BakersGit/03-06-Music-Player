@@ -62,7 +62,7 @@ struct ChartView: View {
                 }
                 List{
                     ForEach(chartEntries, id: \.id) { song in
-                        NavigationLink(destination: SongDetailView()) {
+                        NavigationLink(destination: SongDetailView(selectedSong: song.self)) {
                             HStack{
                                 AsyncImage(url: URL(string: song.artworkUrl100)) { image in
                                     image
@@ -86,21 +86,22 @@ struct ChartView: View {
                         .listStyle(.plain)
                         .scrollContentBackground(.hidden)
                     }
-                    .onAppear() {
-                        Task {
-                            do {
-                                try await self.DataAndJsonDecoder()
-                            } catch {
-                                print("Data not found: \(error)")
-                            }
-                        }
-                    }
+
                 }
                 .frame(width: 350)
                 .clipShape(.rect(cornerRadius: 15))
                 .padding(.vertical,20)
             }
             .navigationTitle("Music Player App")
+            .onAppear() {
+                Task {
+                    do {
+                        try await self.DataAndJsonDecoder()
+                    } catch {
+                        print("Data not found: \(error)")
+                    }
+                }
+            }
         }
     }
     private func DataAndJsonDecoder() async throws {
