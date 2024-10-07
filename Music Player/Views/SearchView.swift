@@ -27,7 +27,6 @@ struct SearchView: View {
                     searchfield.isEmpty || song.name.lowercased().contains(searchfield.lowercased())
                     
                 }) { song in
-                    
                     HStack {
                         AsyncImage(url: URL(string: song.artworkUrl100)) { image in
                             image

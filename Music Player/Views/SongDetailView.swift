@@ -31,24 +31,13 @@ struct SongDetailView: View {
                             .font(.subheadline)
                             .padding()
                     }
-/*                        Button {
-                            if let url = URL(string: selectedSong.url) {
-                                UIApplication.shared.open(url)
-                            }
-                        } label: {
-                            Image("appleMusic")
-                                .resizable()
-                                .frame(width: 150, height: 50)
-                                .scaledToFill()
-                        }
-*/
                         Link(destination: URL(string: selectedSong.url)!) {
                             Image("appleMusic")
                                 .resizable()
                                 .frame(width: 150, height: 50)
                                 .scaledToFill()
                         }
-                        .padding(.bottom, 15)
+                        .padding(.bottom, -50)
                     
                 }
                 .background(Image("back2").resizable().scaledToFill())
@@ -71,3 +60,15 @@ struct SongDetailView: View {
     
     SongDetailView(selectedSong: testSong)
 }
+
+/*                        Button {
+                            if let url = URL(string: selectedSong.url) {
+                                UIApplication.shared.open(url)
+                            }
+                        } label: {
+                            Image("appleMusic")
+                                .resizable()
+                                .frame(width: 150, height: 50)
+                                .scaledToFill()
+                        }
+*/

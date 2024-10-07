@@ -12,7 +12,7 @@ struct ChartView: View {
         ZStack{
             Image("back9")
                 .resizable()
-                .scaledToFill()
+                 .scaledToFill()
                 .ignoresSafeArea(edges: [.top, .bottom, .leading, .trailing])
             VStack{
                 Image("MusicPlayerBack2")
@@ -62,6 +62,13 @@ struct ChartView: View {
                 }
                 List{
                     ForEach(Array(chartEntries.enumerated()), id: \.element.id) { index, song in
+                        /*
+                         Gpt alternativ auskommentiert
+                            ForEach(chartEntries.indices, id: \.self) { index in
+                             let song = chartEntries[index]
+                         NavigationLink(destination: SongDetailView(selectedSong: song)) {
+
+                         */
                         NavigationLink(destination: SongDetailView(selectedSong: song.self)) {
                             HStack{
                                 Text("\(index + 1)")
