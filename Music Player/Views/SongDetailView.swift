@@ -12,12 +12,20 @@ struct SongDetailView: View {
                 .opacity(0.7)
                 .ignoresSafeArea(edges: [.top, .bottom, .leading, .trailing])
             VStack {
-                Text("Song-Title: \(selectedSong.name)")
+                Text("Song: \(selectedSong.name)")
                     .font(.title2)
                     .padding()
                 
-                Text("InfoText.")
+                Text("Artist: \(selectedSong.artistName)")
                     .padding()
+                AsyncImage(url: URL(string: selectedSong.artworkUrl100)) { image in
+                    image
+                        .resizable()
+                        .frame(width: 70, height: 70)
+                        .clipShape(.rect(cornerRadius: 12))
+                } placeholder: {
+                    ProgressView()
+                }
                 Button {
                     if let url = URL(string: selectedSong.url) {
                         UIApplication.shared.open(url)
@@ -29,14 +37,19 @@ struct SongDetailView: View {
                         .scaledToFill()
                 }
                 
+                Link(destination: URL(string: selectedSong.url)!) {
+                                            Image("appleMusic")
+                                                .resizable()
+                                                .frame(width: 150, height: 50)
+                                                .scaledToFill()
+                                        }
+                .padding(.bottom, 15)
+                
             }
+            .frame(width: 350, height: 600)
             .background(Color.white)
+            .clipShape(.rect(cornerRadius: 12))
             .navigationTitle("Song Details")
         }
     }
 }
-/*
- #Preview {
- SongDetailView()
- }
- */
