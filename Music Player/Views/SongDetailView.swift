@@ -51,9 +51,10 @@ struct SongDetailView: View {
                         .padding(.bottom, 15)
                     
                 }
-                .background(Image("back2").resizable().scaledToFill().ignoresSafeArea())
+                .background(Image("back2").resizable().scaledToFill())
+                .frame(width: 375, height: 120)
                 .clipShape(.rect(cornerRadius: 12))
-                .navigationTitle("Song Details")
+                .navigationTitle("Song Detail")
             }
         }
     }

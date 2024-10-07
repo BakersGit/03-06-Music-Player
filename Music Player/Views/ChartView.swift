@@ -61,9 +61,14 @@ struct ChartView: View {
                     .clipShape(RoundedRectangle(cornerRadius: 10))
                 }
                 List{
-                    ForEach(chartEntries, id: \.id) { song in
+                    ForEach(Array(chartEntries.enumerated()), id: \.element.id) { index, song in
                         NavigationLink(destination: SongDetailView(selectedSong: song.self)) {
                             HStack{
+                                Text("\(index + 1)")
+                                    .font(.headline)
+                                    .frame(width: 30, height: 70)
+                                    .padding(.trailing, 10)
+                                
                                 AsyncImage(url: URL(string: song.artworkUrl100)) { image in
                                     image
                                         .resizable()
@@ -86,7 +91,7 @@ struct ChartView: View {
                         .listStyle(.plain)
                         .scrollContentBackground(.hidden)
                     }
-
+                    
                 }
                 .frame(width: 350)
                 .clipShape(.rect(cornerRadius: 15))
