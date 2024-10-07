@@ -12,44 +12,61 @@ struct SongDetailView: View {
                 .opacity(0.7)
                 .ignoresSafeArea(edges: [.top, .bottom, .leading, .trailing])
             VStack {
-                Text("Song: \(selectedSong.name)")
-                    .font(.title2)
-                    .padding()
-                
-                Text("Artist: \(selectedSong.artistName)")
-                    .padding()
                 AsyncImage(url: URL(string: selectedSong.artworkUrl100)) { image in
                     image
                         .resizable()
-                        .frame(width: 70, height: 70)
+                        .frame(width: 375, height: 375)
                         .clipShape(.rect(cornerRadius: 12))
                 } placeholder: {
                     ProgressView()
                 }
-                Button {
-                    if let url = URL(string: selectedSong.url) {
-                        UIApplication.shared.open(url)
+                HStack{
+                    VStack(alignment: .leading) {
+                        
+                        Text(selectedSong.name)
+                            .font(.headline)
+                            .padding()
+                        
+                        Text(selectedSong.artistName)
+                            .font(.subheadline)
+                            .padding()
                     }
-                } label: {
-                    Image("appleMusic")
-                        .resizable()
-                        .frame(width: 150, height: 50)
-                        .scaledToFill()
+/*                        Button {
+                            if let url = URL(string: selectedSong.url) {
+                                UIApplication.shared.open(url)
+                            }
+                        } label: {
+                            Image("appleMusic")
+                                .resizable()
+                                .frame(width: 150, height: 50)
+                                .scaledToFill()
+                        }
+*/
+                        Link(destination: URL(string: selectedSong.url)!) {
+                            Image("appleMusic")
+                                .resizable()
+                                .frame(width: 150, height: 50)
+                                .scaledToFill()
+                        }
+                        .padding(.bottom, 15)
+                    
                 }
-                
-                Link(destination: URL(string: selectedSong.url)!) {
-                                            Image("appleMusic")
-                                                .resizable()
-                                                .frame(width: 150, height: 50)
-                                                .scaledToFill()
-                                        }
-                .padding(.bottom, 15)
-                
+                .background(Image("back2").resizable().scaledToFill().ignoresSafeArea())
+                .clipShape(.rect(cornerRadius: 12))
+                .navigationTitle("Song Details")
             }
-            .frame(width: 350, height: 600)
-            .background(Color.white)
-            .clipShape(.rect(cornerRadius: 12))
-            .navigationTitle("Song Details")
         }
     }
+}
+
+#Preview {
+    let testSong = ChartEntry(
+        id: "Test",
+        name: "Test Song",
+        artistName: "Test Artist",
+        artworkUrl100: "https://Test.com",
+        url: "https://Test.com"
+    )
+    
+    SongDetailView(selectedSong: testSong)
 }
