@@ -4,6 +4,7 @@
 //
 //  Created by Kai Becker on 07.10.24.
 //
+/*
 import AVFoundation
 import Foundation
 
@@ -26,7 +27,6 @@ func playSound(path: String) {
     
 }
 
-/*
- https://music.apple.com/us/album/lea/1310067089?i=1310067434&uo=4
- */
-let TESTMARKUSLOVE: String = " https://music.apple.com/us/album/lea/1310067089?i=1310067434&uo=4"
+
+let TEST: String = " https://music.apple.com/us/album/lea/1310067089?i=1310067434&uo=4"
+*/
