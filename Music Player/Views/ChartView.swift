@@ -63,7 +63,7 @@ struct ChartView: View {
                 List{
                     ForEach(Array(chartEntries.enumerated()), id: \.element.id) { index, song in
                         /*
-                         Gpt alternative auskommentiert
+                         Gpt alternativ auskommentiert
                             ForEach(chartEntries.indices, id: \.self) { index in
                              let song = chartEntries[index]
                          NavigationLink(destination: SongDetailView(selectedSong: song)) {

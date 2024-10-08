@@ -2,6 +2,10 @@ import SwiftUI
 
 struct SongDetailView: View {
     
+    @State var song1 = false
+    
+    private let soundManager = SoundManager()
+    
     var selectedSong: ChartEntry
     
     var body: some View {
@@ -31,6 +35,19 @@ struct SongDetailView: View {
                             .font(.subheadline)
                             .padding()
                     }
+                    Image(systemName: song1 ? "pause.circle.fill": "play.circle.fill")
+                                .font(.system(size: 50))
+                                .padding()
+                                .onTapGesture {
+                                    soundManager.playSound(sound: "\(selectedSong.url)")
+                                    song1.toggle()
+                                    
+                                    if song1{
+                                        soundManager.audioPlayer?.play()
+                                    } else {
+                                        soundManager.audioPlayer?.pause()
+                                    }
+                                }
                         Link(destination: URL(string: selectedSong.url)!) {
                             Image("appleMusic")
                                 .resizable()
@@ -49,17 +66,7 @@ struct SongDetailView: View {
     }
 }
 
-#Preview {
-    let testSong = ChartEntry(
-        id: "Test",
-        name: "Test Song",
-        artistName: "Test Artist",
-        artworkUrl100: "https://Test.com",
-        url: "https://Test.com"
-    )
-    
-    SongDetailView(selectedSong: testSong)
-}
+
 
 /*                        Button {
                             if let url = URL(string: selectedSong.url) {
