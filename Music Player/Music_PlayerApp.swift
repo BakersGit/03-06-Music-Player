@@ -5,17 +5,15 @@ struct Music_PlayerApp: App {
     var body: some Scene {
         WindowGroup {
             TabView{
-                NavigationStack{
-                    ChartView()
+                Tab("Charts", systemImage: "music.house"){
+                    NavigationStack{
+                        ChartView()
+                    }
                 }
-                .tabItem {
-                    Label("Charts", systemImage: "music.house")
-                }
-                NavigationStack {
-                    SearchView()
-                }
-                .tabItem {
-                    Label("Search", systemImage: "magnifyingglass")
+                Tab("Search", systemImage: "magnifyingglass"){
+                    NavigationStack {
+                        SearchView()
+                    }
                 }
             }
         }
