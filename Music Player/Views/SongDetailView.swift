@@ -39,7 +39,8 @@ struct SongDetailView: View {
                                 .font(.system(size: 50))
                                 .padding()
                                 .onTapGesture {
-                                    soundManager.playSound(sound: "\(selectedSong.url)")
+                                    
+                                    soundManager.playSound(sound: "")
                                     song1.toggle()
                                     
                                     if song1{

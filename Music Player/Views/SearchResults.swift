@@ -4,7 +4,7 @@
 //
 //  Created by Kai Becker on 08.10.24.
 //
-
+/*
 import Foundation
 
 struct SearchResults: Codable{
@@ -14,7 +14,7 @@ struct SearchResults: Codable{
 
 struct Results: Codable, Identifiable {
     
-    let id: UUID = UUID()
+    var id: UUID = UUID()
     let trackId: Int?
     let artistName: String
     let trackName: String
@@ -24,4 +24,4 @@ struct Results: Codable, Identifiable {
     let primaryGenreName: String
     let previewUrl: String
 }
-
+*/

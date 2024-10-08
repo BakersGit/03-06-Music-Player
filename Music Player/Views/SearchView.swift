@@ -13,6 +13,7 @@ struct SearchView: View {
     @State private var searchfield: String = ""
     @State private var searchResult: [ChartEntry] = []
     @State private var chartEntries: [Result] = []
+    @State private var searchResults: [SearchResults] = []
 
     var body: some View {
        
@@ -73,6 +74,27 @@ struct SearchView: View {
         self.chartEntries = songs.results ?? []
 
     }
+    func searchITunes(link: String ) async throws {
+            
+            guard let url = URL(string: link) else {
+                throw Errors.invalidURL
+            }
+            
+            do {
+                let (data, response) = try await URLSession.shared.data(from: url)
+                
+                if let httpResponse = response as? HTTPURLResponse, httpResponse.statusCode != 200 {
+                    throw Errors.invalidData
+                }
+                
+                let result = try JSONDecoder().decode(SearchResponse.self, from: data)
+                self.searchResults = result.results
+                
+            } catch {
+                print("Fehler bei der Datenverarbeitung:", error)
+                throw error
+            }
+        }
 }
 
 #Preview {
